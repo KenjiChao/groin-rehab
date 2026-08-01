@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>內收肌拉傷 · 復健與預防圖解</title>
+<style>
+  :root{
+    --bg:#0f1115;
+    --card:#16181d;
+    --panel:#101317;
+    --line:#262a31;
+    --line2:#333842;
+    --ink:#EDE7DD;
+    --muted:#959BA4;
+    --amber:#E0A144;
+    --amber-dim:#7a5726;
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0;background:var(--bg);}
+  body{
+    font-family:"PingFang TC","Heiti TC","Noto Sans TC",-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+    color:var(--ink);
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:430px;margin:0 auto;padding:0 16px 72px;}
+
+  /* ---------- header ---------- */
+  header{padding:34px 0 22px;border-bottom:2px solid var(--amber);margin-bottom:26px;}
+  .kicker{
+    font-size:11px;letter-spacing:.22em;color:var(--amber);
+    text-transform:uppercase;font-weight:700;margin-bottom:12px;
+  }
+  h1{
+    font-size:29px;line-height:1.28;margin:0 0 12px;font-weight:800;letter-spacing:-.01em;
+  }
+  h1 em{font-style:normal;color:var(--amber);}
+  .sub{font-size:14px;color:var(--muted);margin:0;}
+
+  /* ---------- section ---------- */
+  .sec{margin:38px 0 0;}
+  .sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:6px;}
+  .sec-num{
+    font-size:12px;font-weight:800;color:var(--bg);background:var(--amber);
+    padding:2px 8px;border-radius:3px;letter-spacing:.05em;flex:none;
+  }
+  .sec-title{font-size:20px;font-weight:800;margin:0;letter-spacing:-.01em;}
+  .sec-note{font-size:13px;color:var(--muted);margin:0 0 18px;padding-left:2px;}
+  .sec-note b{color:var(--ink);font-weight:600;}
+
+  /* ---------- card ---------- */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:16px 15px 15px;margin-bottom:16px;
+  }
+  .c-top{display:flex;align-items:flex-start;gap:11px;margin-bottom:3px;}
+  .c-idx{
+    flex:none;width:26px;height:26px;border:1.5px solid var(--amber);border-radius:50%;
+    color:var(--amber);font-size:13px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .c-name{font-size:17px;font-weight:800;margin:0;line-height:1.35;}
+  .c-en{font-size:11.5px;color:var(--muted);letter-spacing:.04em;margin:1px 0 0;}
+
+  figure{margin:12px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 4px 2px;}
+  figure svg{display:block;width:100%;height:auto;}
+  figcaption{
+    font-size:11.5px;color:var(--muted);text-align:center;padding:2px 8px 7px;
+  }
+
+  .dose{
+    display:flex;flex-wrap:wrap;gap:6px;margin:13px 0 12px;
+  }
+  .pill{
+    font-size:12px;font-weight:700;padding:4px 9px;border-radius:4px;
+    background:#20242b;color:var(--ink);border:1px solid var(--line2);
+  }
+  .pill.hot{background:var(--amber);color:#171207;border-color:var(--amber);}
+
+  ul.pts{margin:0;padding:0;list-style:none;}
+  ul.pts li{
+    font-size:13.5px;padding:0 0 0 17px;position:relative;margin-bottom:6px;color:#D8D3CA;
+  }
+  ul.pts li:before{
+    content:"";position:absolute;left:0;top:8.5px;width:6px;height:6px;
+    background:var(--amber);border-radius:50%;
+  }
+  ul.pts li.bad:before{background:#8A4B3C;}
+  ul.pts li b{color:#fff;font-weight:700;}
+  .bad-label{color:#C8735C;font-weight:700;}
+
+  a.vid{
+    display:flex;align-items:center;gap:8px;margin-top:12px;
+    font-size:13px;font-weight:700;color:var(--amber);text-decoration:none;
+    border:1px solid var(--amber-dim);border-radius:6px;padding:9px 11px;
+  }
+  a.vid:active{background:#1c1a14;}
+  a.vid span.pl{
+    flex:none;width:17px;height:17px;border-radius:50%;background:var(--amber);
+    display:flex;align-items:center;justify-content:center;
+  }
+  a.vid span.pl:after{
+    content:"";border-left:6px solid #171207;border-top:4px solid transparent;
+    border-bottom:4px solid transparent;margin-left:2px;
+  }
+
+  /* ---------- schedule ---------- */
+  .wk{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+  .wk-row{display:flex;border-bottom:1px solid var(--line);}
+  .wk-row:last-child{border-bottom:none;}
+  .wk-d{
+    flex:none;width:66px;padding:11px 10px;font-size:12.5px;font-weight:800;
+    background:#1b1e24;color:var(--amber);border-right:1px solid var(--line);
+    display:flex;align-items:center;
+  }
+  .wk-c{padding:11px 12px;font-size:13px;color:#D8D3CA;}
+  .wk-c small{display:block;color:var(--muted);font-size:11.5px;margin-top:1px;}
+
+  .note{
+    border-left:3px solid var(--amber);background:#191b20;
+    padding:12px 14px;margin:22px 0 0;border-radius:0 6px 6px 0;
+  }
+  .note p{margin:0;font-size:13.5px;color:#D8D3CA;}
+  .note p+p{margin-top:8px;}
+  .note b{color:#fff;}
+
+  .gate{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px;}
+  .gate h3{margin:0 0 10px;font-size:15px;font-weight:800;}
+  .gate ul{margin:0;padding:0 0 0 2px;list-style:none;}
+  .gate li{font-size:13.5px;padding:0 0 0 24px;position:relative;margin-bottom:8px;color:#D8D3CA;}
+  .gate li:before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--amber);font-weight:800;font-size:14px;
+  }
+
+  footer{
+    margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+    font-size:11.5px;color:#6E747C;line-height:1.7;
+  }
+  footer a{color:#8b9199;}
+</style>
+</head>
+<body>
+
+<!-- shared svg defs -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#E0A144"/>
+  </marker>
+  <marker id="arg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#7d848d"/>
+  </marker>
+</defs></svg>
+
+<div class="wrap">
+
+<header>
+  <div class="kicker">Adductor Strain · Rehab &amp; Prevention</div>
+  <h1>右內收肌拉傷<br><em>復健與預防</em>動作圖解</h1>
+  <p class="sub">10 個動作 · 手繪示意 + 劑量 + 常見錯誤 + 示範影片<br>金色 = 正在出力／移動的部位</p>
+</header>
+
+<!-- ============ SECTION 1 ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">STAGE 1</span><h2 class="sec-title">傷後 2–14 天</h2></div>
+  <p class="sec-note">目標：<b>止痛 + 保住力量</b>。只做等長，不拉伸到痛。做的當下不痛、隔天不加劇，就是對的劑量。</p>
+
+  <!-- 1 ball squeeze -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">1</div>
+      <div><h3 class="c-name">膝間夾球等長</h3><p class="c-en">ISOMETRIC ADDUCTOR SQUEEZE</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 250">
+        <!-- mat, landscape = lying down -->
+        <rect x="24" y="52" width="352" height="150" rx="10" fill="#141920" stroke="#252a32" stroke-width="1.5"/>
+        <!-- head (left) -->
+        <circle cx="66" cy="127" r="17" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso, lying horizontally -->
+        <path d="M88 105 L88 149 L176 156 L176 98 Z" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linejoin="round"/>
+        <!-- arms alongside body -->
+        <path d="M96 100 L150 82" fill="none" stroke="#C9CDD3" stroke-width="7" stroke-linecap="round"/>
+        <path d="M96 154 L150 172" fill="none" stroke="#C9CDD3" stroke-width="7" stroke-linecap="round"/>
+        <!-- thighs out to knees (working) -->
+        <path d="M176 106 L264 108" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round"/>
+        <path d="M176 148 L264 146" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round"/>
+        <!-- shins fold back, feet flat -->
+        <path d="M264 108 L216 78" fill="none" stroke="#C9CDD3" stroke-width="9.5" stroke-linecap="round"/>
+        <path d="M264 146 L216 176" fill="none" stroke="#C9CDD3" stroke-width="9.5" stroke-linecap="round"/>
+        <!-- ball between knees -->
+        <circle cx="264" cy="127" r="15" fill="#0f1115" stroke="#E0A144" stroke-width="4.5"/>
+        <!-- squeeze arrows -->
+        <path d="M264 62 L264 106" stroke="#E0A144" stroke-width="4" marker-end="url(#ar)"/>
+        <path d="M264 192 L264 148" stroke="#E0A144" stroke-width="4" marker-end="url(#ar)"/>
+        <text x="290" y="70" fill="#959BA4" font-size="13" font-family="sans-serif">夾</text>
+        <text x="290" y="196" fill="#959BA4" font-size="13" font-family="sans-serif">夾</text>
+        <text x="24" y="36" fill="#6E747C" font-size="12" font-family="sans-serif">俯視 · 平躺屈膝</text>
+        <text x="376" y="36" fill="#6E747C" font-size="11.5" font-family="sans-serif" text-anchor="end">腳掌踩地</text>
+      </svg>
+      <figcaption>平躺屈膝 90°，兩膝夾球／夾拳，緩慢加力到約 4–5 成</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">撐 30–45 秒</span><span class="pill">休 30 秒</span><span class="pill">5 組</span><span class="pill">每天 2 次</span>
+    </div>
+    <ul class="pts">
+      <li>力量從 <b>30%</b> 開始，不痛才往 50%、70% 加</li>
+      <li>等長本身有<b>鎮痛效果</b>，做完通常會比做前鬆</li>
+      <li>球放<b>膝蓋之間</b>不是腳踝之間，槓桿短、負荷低</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>一開始就全力夾，或憋氣。要能正常說話</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=LV10oi6ruUY" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Adductor Ball Squeeze</a>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">STAGE 2</span><h2 class="sec-title">會動了，開始加負荷</h2></div>
+  <p class="sec-note">條件：<b>全力夾球已完全不痛</b>。開始有活動範圍的肌力訓練，先向心、再離心。</p>
+
+  <!-- 2 side-lying adduction -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">2</div>
+      <div><h3 class="c-name">側躺內收抬腿</h3><p class="c-en">SIDE-LYING HIP ADDUCTION</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="234" x2="384" y2="234" stroke="#3a4049" stroke-width="3"/>
+        <!-- head -->
+        <circle cx="66" cy="196" r="17" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso -->
+        <path d="M88 199 L206 202" fill="none" stroke="#C9CDD3" stroke-width="16" stroke-linecap="round"/>
+        <!-- support arm -->
+        <path d="M108 194 L128 168 L156 178" fill="none" stroke="#C9CDD3" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- top leg: bent, foot on floor in front -->
+        <path d="M206 197 L252 162 L262 228" fill="none" stroke="#8f959d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- rest position (dashed) -->
+        <path d="M209 210 L344 224" fill="none" stroke="#565c66" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+        <!-- bottom leg lifted (working) -->
+        <path d="M209 209 L346 168" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round"/>
+        <!-- foot -->
+        <path d="M346 168 L360 158" fill="none" stroke="#E0A144" stroke-width="8" stroke-linecap="round"/>
+        <!-- lift arrow -->
+        <path d="M352 216 Q372 196 360 174" fill="none" stroke="#E0A144" stroke-width="4" marker-end="url(#ar)"/>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">側視 · 躺在傷側</text>
+        <text x="228" y="252" fill="#6E747C" font-size="11.5" font-family="sans-serif">上腳跨到前面踩地</text>
+      </svg>
+      <figcaption>躺在<b>傷側</b>（右側躺），下方那條腿伸直往上抬 15–25 公分</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">15 下 × 3 組</span><span class="pill">每側</span><span class="pill">隔天</span><span class="pill">下放 3 秒</span>
+    </div>
+    <ul class="pts">
+      <li>抬起 1 秒、<b>放下 3 秒</b>，離心才是重點</li>
+      <li>腳尖朝正前方，不要外八（外八會變成用髖屈肌代償）</li>
+      <li>骨盆不要往後倒，身體維持一直線</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>抬太高。抬到 20 公分左右已達末端，再高是腰在扭</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=nCkyjl20TFQ" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Side-Lying Adductor Raise</a>
+  </div>
+
+  <!-- 3 slider -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">3</div>
+      <div><h3 class="c-name">毛巾／滑盤內收</h3><p class="c-en">ADDUCTOR SLIDE-OUT</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 288">
+        <line x1="16" y1="238" x2="384" y2="238" stroke="#3a4049" stroke-width="3"/>
+        <!-- head -->
+        <circle cx="152" cy="42" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso -->
+        <path d="M136 64 L168 64 L174 142 L134 142 Z" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linejoin="round"/>
+        <!-- arms -->
+        <path d="M136 76 L114 124" fill="none" stroke="#C9CDD3" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M168 76 L190 124" fill="none" stroke="#C9CDD3" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- support leg, knee bent -->
+        <path d="M142 146 L128 192 L134 234" fill="none" stroke="#C9CDD3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- sliding leg, straight (working) -->
+        <path d="M168 146 L286 226" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round"/>
+        <!-- slider disc under foot -->
+        <rect x="272" y="228" width="54" height="10" rx="5" fill="#E0A144"/>
+        <!-- motion arrows below floor -->
+        <path d="M212 262 L318 262" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <path d="M318 282 L212 282" stroke="#7d848d" stroke-width="3.5" marker-end="url(#arg)"/>
+        <text x="200" y="266" fill="#E0A144" font-size="12.5" font-family="sans-serif" text-anchor="end">慢慢滑出</text>
+        <text x="200" y="286" fill="#959BA4" font-size="12.5" font-family="sans-serif" text-anchor="end">收回</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">正視</text>
+        <text x="384" y="30" fill="#6E747C" font-size="11.5" font-family="sans-serif" text-anchor="end">傷側腳踩毛巾</text>
+      </svg>
+      <figcaption>站姿，傷側腳踩毛巾／滑盤，向外滑出再用內收肌拉回</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">8–10 下 × 3 組</span><span class="pill">滑出 3 秒</span><span class="pill">每週 2 次</span>
+    </div>
+    <ul class="pts">
+      <li>滑出的那段是<b>離心負荷</b>，最有訓練價值，一定要慢</li>
+      <li>只滑到<b>感覺緊、還不痛</b>的位置就停，範圍逐週加大</li>
+      <li>支撐腳可以微彎，上半身保持挺直</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>滑到底靠韌帶撐住。那是被動拉伸，不是訓練</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=6U7dfuxaX9g" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Adductor Slides with Towel</a>
+  </div>
+</section>
+
+<!-- ============ SECTION 3 ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">CORE</span><h2 class="sec-title">主菜：Copenhagen</h2></div>
+  <p class="sec-note">唯一有大型 RCT 證明能<b>降低腹股溝傷發生率約 41%</b> 的動作（Harøy 2019，挪威足球員）。好了之後也要永久留在課表。</p>
+
+  <!-- 4 short lever -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">4</div>
+      <div><h3 class="c-name">Copenhagen ｜短槓桿</h3><p class="c-en">SHORT-LEVER COPENHAGEN ADDUCTION</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="238" x2="384" y2="238" stroke="#3a4049" stroke-width="3"/>
+        <!-- bench -->
+        <rect x="246" y="150" width="140" height="13" rx="3" fill="#2c323b"/>
+        <rect x="262" y="163" width="10" height="75" fill="#22272e"/>
+        <rect x="362" y="163" width="10" height="75" fill="#22272e"/>
+        <!-- head -->
+        <circle cx="70" cy="152" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- forearm on floor + upper arm -->
+        <path d="M62 232 L118 232" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linecap="round"/>
+        <path d="M118 232 L108 178" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linecap="round"/>
+        <!-- torso: shoulder to hip, straight diagonal -->
+        <path d="M104 176 L226 143" fill="none" stroke="#C9CDD3" stroke-width="15" stroke-linecap="round"/>
+        <!-- top leg: knee on bench (WORKING) -->
+        <path d="M226 141 L284 146 L340 132" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- bottom leg hanging, lifts to meet -->
+        <path d="M228 152 L292 186 L352 190" fill="none" stroke="#8f959d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- dashed alignment line -->
+        <path d="M56 186 L236 138" fill="none" stroke="#565c66" stroke-width="2.5" stroke-dasharray="7 6"/>
+        <!-- lift arrows -->
+        <path d="M300 208 L300 172" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <path d="M186 190 L192 160" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <text x="290" y="228" fill="#959BA4" font-size="12" font-family="sans-serif" text-anchor="middle">下腳抬起</text>
+        <text x="286" y="122" fill="#959BA4" font-size="12" font-family="sans-serif">膝蓋放桌面</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">側視 · 傷側在上</text>
+      </svg>
+      <figcaption>前臂撐地側棒式，<b>上腳膝蓋</b>放沙發／床沿，用內收肌把髖推到一直線</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">起步 3–5 下 × 3 組</span><span class="pill">2 週後 8–10 下</span><span class="pill">每週 2 次</span>
+    </div>
+    <ul class="pts">
+      <li>撐起 1 秒、<b>下放 3 秒</b>。價值在下放那段</li>
+      <li>耳—肩—髖—膝一直線，<b>不要塌腰、不要翹屁股</b></li>
+      <li>第一次做完會痠 2–3 天，這正常。所以第一次只做 3 下</li>
+      <li>太難就縮短槓桿：膝蓋放更靠近身體，或腳先踩地板減重</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>第一天就做長槓桿滿組。這動作的 DOMS 是出了名的重</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=lBIcQzr-cQs" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Copenhagen 完整漸進</a>
+  </div>
+
+  <!-- 5 long lever -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">5</div>
+      <div><h3 class="c-name">Copenhagen ｜長槓桿</h3><p class="c-en">LONG-LEVER COPENHAGEN ADDUCTION</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="238" x2="384" y2="238" stroke="#3a4049" stroke-width="3"/>
+        <!-- bench further right -->
+        <rect x="288" y="150" width="98" height="13" rx="3" fill="#2c323b"/>
+        <rect x="300" y="163" width="10" height="75" fill="#22272e"/>
+        <rect x="366" y="163" width="10" height="75" fill="#22272e"/>
+        <!-- head -->
+        <circle cx="70" cy="152" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <path d="M62 232 L118 232" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linecap="round"/>
+        <path d="M118 232 L108 178" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linecap="round"/>
+        <path d="M104 176 L226 143" fill="none" stroke="#C9CDD3" stroke-width="15" stroke-linecap="round"/>
+        <!-- top leg STRAIGHT, ankle on bench -->
+        <path d="M226 141 L330 147" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round"/>
+        <path d="M330 147 L348 138" fill="none" stroke="#E0A144" stroke-width="8" stroke-linecap="round"/>
+        <!-- bottom leg -->
+        <path d="M228 152 L296 190 L356 196" fill="none" stroke="#8f959d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M56 186 L236 138" fill="none" stroke="#565c66" stroke-width="2.5" stroke-dasharray="7 6"/>
+        <path d="M188 192 L194 160" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <text x="300" y="128" fill="#959BA4" font-size="12" font-family="sans-serif">腳踝放桌面</text>
+        <text x="150" y="212" fill="#959BA4" font-size="12" font-family="sans-serif" text-anchor="middle">髖推高</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">側視 · 進階版</text>
+      </svg>
+      <figcaption>同上，但上腳<b>伸直、腳踝</b>放支撐面。力矩大幅增加</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">6–8 下 × 3 組</span><span class="pill">熟練後 12–15 下</span><span class="pill">每週 2 次</span>
+    </div>
+    <ul class="pts">
+      <li>短槓桿能穩定做到 <b>3×10 且隔天不痠</b> 才升級</li>
+      <li>賽季中每週 1 次也有維持效果，不必硬撐 2 次</li>
+      <li>兩側都要練，不是只練傷側</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>身體向前傾倒變成趴姿。骨盆要正對前方</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=L6qfTLKhjnk" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Copenhagen Adduction</a>
+  </div>
+</section>
+
+<!-- ============ SECTION 4 ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">SUPPORT</span><h2 class="sec-title">配菜：修掉根本原因</h2></div>
+  <p class="sec-note">只練內收肌會把<b>內收／外展比值</b>推得更歪，而核心不夠力時內收肌會多做工。這四個是把力量赤字補完整的部分。</p>
+
+  <!-- 6 monster walk -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">6</div>
+      <div><h3 class="c-name">彈力帶側走（怪獸走）</h3><p class="c-en">BANDED LATERAL / MONSTER WALK</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="240" x2="384" y2="240" stroke="#3a4049" stroke-width="3"/>
+        <!-- head -->
+        <circle cx="200" cy="38" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso -->
+        <path d="M182 60 L218 60 L224 128 L176 128 Z" fill="none" stroke="#C9CDD3" stroke-width="8" stroke-linejoin="round"/>
+        <!-- arms folded front -->
+        <path d="M182 72 L164 106 L200 112" fill="none" stroke="#C9CDD3" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M218 72 L236 106 L200 112" fill="none" stroke="#C9CDD3" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- legs athletic stance -->
+        <path d="M182 130 L156 182 L148 236" fill="none" stroke="#C9CDD3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M218 130 L244 182 L252 236" fill="none" stroke="#C9CDD3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- band above knees -->
+        <path d="M158 172 Q200 190 242 172" fill="none" stroke="#E0A144" stroke-width="7" stroke-linecap="round"/>
+        <path d="M158 172 Q200 182 242 172" fill="none" stroke="#E0A144" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+        <!-- step arrow -->
+        <path d="M282 214 L354 214" stroke="#E0A144" stroke-width="4" marker-end="url(#ar)"/>
+        <text x="318" y="238" fill="#959BA4" font-size="12.5" font-family="sans-serif" text-anchor="middle">側向踏步</text>
+        <text x="200" y="216" fill="#E0A144" font-size="12.5" font-family="sans-serif" text-anchor="middle">膝蓋往外頂住帶子</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">正視</text>
+      </svg>
+      <figcaption>彈力帶套<b>膝蓋上方</b>，微蹲、腳尖朝前，橫向踏步 10–15 步再回來</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">15 步 × 3 組</span><span class="pill">左右來回</span><span class="pill">每週 2–3 次</span>
+    </div>
+    <ul class="pts">
+      <li>目標是臀中肌。<b>內收／外展力量比 &lt; 80% 是已知風險因子</b>（Tyler 2001）</li>
+      <li>全程<b>保持微蹲</b>，不要一步一站起</li>
+      <li>後腳不要被前腳拖過去，兩腳始終保持張力</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>膝蓋內夾。那就完全練不到目標肌肉</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=hE4UsbLMjC8" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Resistance Band Monster Walk</a>
+  </div>
+
+  <!-- 7 pallof -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">7</div>
+      <div><h3 class="c-name">Pallof Press（抗旋）</h3><p class="c-en">PALLOF PRESS · ANTI-ROTATION</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <!-- anchor -->
+        <rect x="20" y="92" width="14" height="52" rx="3" fill="#2c323b"/>
+        <text x="27" y="164" fill="#6E747C" font-size="11.5" font-family="sans-serif" text-anchor="middle">固定點</text>
+        <!-- band with zigzag -->
+        <path d="M34 118 L96 118 L106 106 L120 130 L134 106 L148 130 L158 118 L214 118" fill="none" stroke="#E0A144" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <!-- head (top view, nose down = facing forward) -->
+        <circle cx="252" cy="118" r="20" fill="none" stroke="#C9CDD3" stroke-width="7"/>
+        <path d="M252 138 L246 150 L258 150 Z" fill="#C9CDD3"/>
+        <!-- shoulders -->
+        <path d="M252 152 L252 168" fill="none" stroke="#C9CDD3" stroke-width="7"/>
+        <path d="M218 172 L286 172" fill="none" stroke="#C9CDD3" stroke-width="14" stroke-linecap="round"/>
+        <!-- arms forward (upward on page) -->
+        <path d="M224 168 L216 120" fill="none" stroke="#C9CDD3" stroke-width="7.5" stroke-linecap="round"/>
+        <path d="M280 168 L214 118" fill="none" stroke="#C9CDD3" stroke-width="7.5" stroke-linecap="round"/>
+        <circle cx="212" cy="118" r="8" fill="#C9CDD3"/>
+        <!-- feet -->
+        <path d="M226 196 L226 216" fill="none" stroke="#8f959d" stroke-width="8" stroke-linecap="round"/>
+        <path d="M278 196 L278 216" fill="none" stroke="#8f959d" stroke-width="8" stroke-linecap="round"/>
+        <!-- rotation force arrow -->
+        <path d="M310 196 Q292 220 254 222 Q216 224 200 202" fill="none" stroke="#8A4B3C" stroke-width="4" marker-end="url(#ar)" opacity="0.9"/>
+        <text x="256" y="248" fill="#C8735C" font-size="12" font-family="sans-serif" text-anchor="middle">帶子想把你轉過去 → 抵抗它</text>
+        <text x="196" y="96" fill="#E0A144" font-size="12.5" font-family="sans-serif" text-anchor="end">往正前方推直</text>
+        <text x="358" y="30" fill="#6E747C" font-size="12" font-family="sans-serif" text-anchor="end">俯視</text>
+      </svg>
+      <figcaption>側身站在固定點旁，雙手在胸前握住彈力帶，<b>往正前方推直並停住</b></figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">推出停 3–5 秒</span><span class="pill">10 下 × 3 組</span><span class="pill">每側</span>
+    </div>
+    <ul class="pts">
+      <li>保護的是<b>腹直肌—內收肌在恥骨的共同附著</b>，這是腹股溝傷的另一半原因</li>
+      <li>手推直的瞬間力矩最大，撐住不要被轉走</li>
+      <li>核心夾緊、肋骨下沉，屁股微收</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>用手臂較勁而軀幹跟著轉。轉了就失去意義，改用輕一點的帶子</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=0C99UZkbRQg" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Pallof Press</a>
+  </div>
+
+  <!-- 8 dead bug -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">8</div>
+      <div><h3 class="c-name">死蟲</h3><p class="c-en">DEAD BUG</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="222" x2="384" y2="222" stroke="#3a4049" stroke-width="3"/>
+        <!-- head -->
+        <circle cx="112" cy="196" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso lying -->
+        <path d="M134 200 L238 200" fill="none" stroke="#C9CDD3" stroke-width="16" stroke-linecap="round"/>
+        <!-- low back contact marker -->
+        <path d="M196 178 L196 194" stroke="#E0A144" stroke-width="3" marker-end="url(#ar)"/>
+        <text x="196" y="170" fill="#E0A144" font-size="11.5" font-family="sans-serif" text-anchor="middle">腰貼地</text>
+        <!-- static leg: tabletop 90/90 -->
+        <path d="M238 198 L250 132 L312 130" fill="none" stroke="#8f959d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- moving leg extends (working) -->
+        <path d="M240 206 L292 176 L356 192" fill="none" stroke="#E0A144" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M330 214 L356 202" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <!-- static arm up -->
+        <path d="M146 194 L142 122" fill="none" stroke="#8f959d" stroke-width="7.5" stroke-linecap="round"/>
+        <!-- moving arm overhead (working) -->
+        <path d="M144 202 L96 168 L46 158" fill="none" stroke="#E0A144" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M72 182 L46 170" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <text x="200" y="248" fill="#959BA4" font-size="12" font-family="sans-serif" text-anchor="middle">對側手＋腳同時伸出，再慢慢收回</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">側視</text>
+      </svg>
+      <figcaption>平躺，手腳呈 90/90，<b>對側</b>手腳同時緩慢伸出，腰不可以離地</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">8 下 × 3 組</span><span class="pill">每側</span><span class="pill">全程慢</span>
+    </div>
+    <ul class="pts">
+      <li>下背<b>全程貼地</b>。若腰拱起就是核心撐不住，縮小伸出範圍</li>
+      <li>吐氣配合伸出，肋骨往下收</li>
+      <li>腳伸得越低越難，從高一點開始</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>做很快、腰跟著上下浮動。慢到無聊才是對的</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=GbSC02oU3To" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Dead Bug</a>
+  </div>
+
+  <!-- 9 90/90 -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">9</div>
+      <div><h3 class="c-name">90/90 髖轉換</h3><p class="c-en">90/90 HIP SWITCH</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <!-- head -->
+        <circle cx="200" cy="44" r="17" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso top view -->
+        <path d="M176 74 L224 74" fill="none" stroke="#C9CDD3" stroke-width="13" stroke-linecap="round"/>
+        <path d="M200 80 L200 112" fill="none" stroke="#C9CDD3" stroke-width="13" stroke-linecap="round"/>
+        <!-- pelvis -->
+        <path d="M176 116 L224 116" fill="none" stroke="#C9CDD3" stroke-width="15" stroke-linecap="round"/>
+        <!-- front leg: thigh forward-left, shin to the right -->
+        <path d="M180 120 L118 154 L176 194" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- back leg: thigh to right, shin back -->
+        <path d="M220 120 L288 138 L300 206" fill="none" stroke="#8f959d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- switch arrow -->
+        <path d="M120 214 Q200 250 296 226" fill="none" stroke="#E0A144" stroke-width="4" marker-end="url(#ar)" marker-start="url(#ar)"/>
+        <text x="106" y="140" fill="#E0A144" font-size="12" font-family="sans-serif" text-anchor="end">前腳 90°</text>
+        <text x="316" y="152" fill="#959BA4" font-size="12" font-family="sans-serif">後腳 90°</text>
+        <text x="200" y="246" fill="#959BA4" font-size="12" font-family="sans-serif" text-anchor="middle">兩膝一起倒向另一側，交換前後</text>
+        <text x="18" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">俯視 · 坐姿</text>
+      </svg>
+      <figcaption>坐姿，前後腿各彎 90°，兩膝同時倒向另一側來回交換</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">10 次來回</span><span class="pill">每天 2 分鐘</span><span class="pill">休息日也做</span>
+    </div>
+    <ul class="pts">
+      <li>練<b>髖內旋</b>。內旋受限的人，轉身時的力量會轉嫁到內收肌</li>
+      <li>從手撐地開始，越能挺胸坐直難度越高</li>
+      <li>倒下去時屁股盡量不要離地</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>用甩的。要慢速、有控制地換邊</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=DCC_HFo5318" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · 90/90 Hip Switch</a>
+  </div>
+
+  <!-- 10 SL RDL -->
+  <div class="card">
+    <div class="c-top">
+      <div class="c-idx">10</div>
+      <div><h3 class="c-name">單腳硬舉</h3><p class="c-en">SINGLE-LEG ROMANIAN DEADLIFT</p></div>
+    </div>
+    <figure>
+      <svg viewBox="0 0 400 258">
+        <line x1="16" y1="240" x2="384" y2="240" stroke="#3a4049" stroke-width="3"/>
+        <!-- dashed straight line head->back foot -->
+        <path d="M92 118 L344 124" fill="none" stroke="#565c66" stroke-width="2.5" stroke-dasharray="7 6"/>
+        <!-- head -->
+        <circle cx="112" cy="122" r="16" fill="none" stroke="#C9CDD3" stroke-width="8"/>
+        <!-- torso hinged forward -->
+        <path d="M132 128 L212 142" fill="none" stroke="#C9CDD3" stroke-width="15" stroke-linecap="round"/>
+        <!-- arm hanging with weight -->
+        <path d="M140 136 L134 188" fill="none" stroke="#C9CDD3" stroke-width="7" stroke-linecap="round"/>
+        <rect x="118" y="188" width="34" height="13" rx="4" fill="#C9CDD3"/>
+        <!-- standing leg (slight knee bend) -->
+        <path d="M212 144 L216 192 L210 236" fill="none" stroke="#C9CDD3" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- back leg straight (working chain) -->
+        <path d="M214 140 L276 132 L336 124" fill="none" stroke="#E0A144" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M336 124 L352 114" fill="none" stroke="#E0A144" stroke-width="8" stroke-linecap="round"/>
+        <!-- hinge arrow -->
+        <path d="M244 178 Q222 200 196 202" fill="none" stroke="#E0A144" stroke-width="3.5" marker-end="url(#ar)"/>
+        <text x="250" y="98" fill="#959BA4" font-size="12" font-family="sans-serif" text-anchor="middle">頭—髖—後腳跟一直線</text>
+        <text x="256" y="204" fill="#959BA4" font-size="12" font-family="sans-serif">髖向後推</text>
+        <text x="16" y="30" fill="#6E747C" font-size="12" font-family="sans-serif">側視</text>
+      </svg>
+      <figcaption>單腳站，髖關節向後推、上身前傾，後腳與軀幹連成一直線</figcaption>
+    </figure>
+    <div class="dose">
+      <span class="pill hot">8 下 × 3 組</span><span class="pill">每側</span><span class="pill">每週 2 次</span>
+    </div>
+    <ul class="pts">
+      <li>練<b>單腳穩定與髖鉸鏈</b>，這是變向落地時骨盆不亂晃的基礎</li>
+      <li>骨盆保持水平，<b>後腳腳尖朝下</b>不要外翻</li>
+      <li>先徒手練到穩，再加重量</li>
+      <li class="bad"><span class="bad-label">錯誤：</span>用彎腰代替髖後推。背要維持中立</li>
+    </ul>
+    <a class="vid" href="https://www.youtube.com/watch?v=Zfr6wizR8rs" target="_blank" rel="noopener"><span class="pl"></span>示範影片 · Single-Leg RDL Tutorial</a>
+  </div>
+</section>
+
+<!-- ============ WARMUP ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">WARM-UP</span><h2 class="sec-title">下場前 12–15 分鐘</h2></div>
+  <p class="sec-note">運動<b>前不要靜態拉伸</b>（會降低隨後的力量輸出），要動態。</p>
+  <div class="wk">
+    <div class="wk-row"><div class="wk-d">3–4 分</div><div class="wk-c">慢跑／原地跑到微微出汗<small>組織升溫，這步沒有捷徑</small></div></div>
+    <div class="wk-row"><div class="wk-d">3 分</div><div class="wk-c">動態活動度<small>腿前後擺、側向擺腿、弓步轉體，各 10 下</small></div></div>
+    <div class="wk-row"><div class="wk-d">1 分</div><div class="wk-c">內收肌預啟動<small>膝間夾球等長 3 × 15 秒 — 90% 的人跳過這步，而你就是拉這裡的人</small></div></div>
+    <div class="wk-row"><div class="wk-d">3 分</div><div class="wk-c">漸進加速<small>50% → 70% → 90%，各兩趟</small></div></div>
+    <div class="wk-row"><div class="wk-d">2–3 分</div><div class="wk-c">變向／切入<small>慢速做 4–5 次，再開始正式對抗</small></div></div>
+  </div>
+</section>
+
+<!-- ============ WEEKLY ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">PLAN</span><h2 class="sec-title">回場後的一週長怎樣</h2></div>
+  <p class="sec-note">重點不是總量，是<b>不要連兩天高強度</b>，而且每週至少留 1 天完全休息。</p>
+  <div class="wk">
+    <div class="wk-row"><div class="wk-d">一</div><div class="wk-c">Copenhagen + 臀中肌 + 核心<small>動作 4/5、6、7、8</small></div></div>
+    <div class="wk-row"><div class="wk-d">二</div><div class="wk-c">高強度球場日<small>衝刺／變向／對抗</small></div></div>
+    <div class="wk-row"><div class="wk-d">三</div><div class="wk-c">低強度或休息<small>90/90 + 活動度 2 分鐘</small></div></div>
+    <div class="wk-row"><div class="wk-d">四</div><div class="wk-c">Copenhagen + 單腳硬舉<small>動作 4/5、10、6</small></div></div>
+    <div class="wk-row"><div class="wk-d">五</div><div class="wk-c">低強度技術／輕鬆跑</div></div>
+    <div class="wk-row"><div class="wk-d">六</div><div class="wk-c">高強度球場日</div></div>
+    <div class="wk-row"><div class="wk-d">日</div><div class="wk-c">完全休息<small>37 歲比 27 歲更需要這天</small></div></div>
+  </div>
+  <div class="note">
+    <p><b>週總量的跳升控制在前一週的 1.3 倍以內。</b>這個數字來自急性:慢性負荷比（ACWR）研究，近年在統計方法上被不少批評，別當精確門檻——方向性是穩的，數字當粗略護欄用。</p>
+  </div>
+</section>
+
+<!-- ============ RTP ============ -->
+<section class="sec">
+  <div class="sec-head"><span class="sec-num">GATE</span><h2 class="sec-title">回場檢查（看標準，不看天數）</h2></div>
+  <div class="gate">
+    <h3>三項全過才回去踢</h3>
+    <ul>
+      <li>全力夾球<b>完全不痛</b>，且力量與健側差距 &lt; 10%</li>
+      <li>全速衝刺 + 急停變向<b>當下無痛</b></li>
+      <li><b>隔天沒有延遲性疼痛</b>（這項最常被跳過）</li>
+    </ul>
+  </div>
+  <div class="note">
+    <p>能不能斷開這個循環，決定在<b>「不痛之後你還練了幾週」</b>，不在「你休息了幾天」。腹股溝傷的復發率在足球傷病裡是最高的一群，原因幾乎都是同一個：痛消失得比力量恢復快，於是帶著 15–20% 的力量赤字回場。</p>
+    <p>下列狀況直接看醫生：痛點在<b>恥骨正中央</b>而非大腿內側／咳嗽打噴嚏會痛／超過 6 週沒明顯改善／摸得到肌肉凹陷或大片瘀青。</p>
+  </div>
+</section>
+
+<footer>
+  參考：Harøy et al. 2019, <i>BJSM</i>（Copenhagen adduction，腹股溝傷發生率降約 41%）；Tyler et al. 2001, <i>AJSM</i>（內收／外展力量比與傷害風險）；Hölmich et al. 1999, <i>Lancet</i>（主動訓練 vs 被動治療）。<br><br>
+  本頁為訓練參考，非醫療診斷。疼痛加劇、無法負重或出現上述紅旗症狀請就醫。
+</footer>
+
+</div>
+</body>
+</html>
